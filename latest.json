@@ -1,9 +1,9 @@
 {
-  "version": "2.42.0",
-  "cl": "1047352452",
+  "version": "2.43.0",
+  "cl": "1051015951",
   "os_type": "windows",
   "arch": "amd64",
-  "execution_id": "6194469217894400",
-  "installer_sha256": "6f166f858139d01d7bcc1bd42a495e0279dcca3837d1bee5853347f22798e587",
-  "source_url": "https://storage.googleapis.com/antigravity-public/antigravity-hub/2.42.0-6194469217894400/windows-x64/Antigravity-x64.exe"
+  "execution_id": "5263520628080640",
+  "installer_sha256": "828623bfa7abcf536e19dfc695cc586e05b50552138cc5b2c9ea1f2bc6f5c3b8",
+  "source_url": "https://storage.googleapis.com/antigravity-public/antigravity-hub/2.43.0-5263520628080640/windows-x64/Antigravity-x64.exe"
 }
