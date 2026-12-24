@@ -1,0 +1,9 @@
+{
+  "version": "2.43.1",
+  "cl": "1051944599",
+  "os_type": "windows",
+  "arch": "amd64",
+  "execution_id": "4643048328658944",
+  "installer_sha256": "51fb9863b2837c00d2d2c636af2fa8d2ea643c8157fbbb4d0095cb8b27864210",
+  "source_url": "https://storage.googleapis.com/antigravity-public/antigravity-hub/2.43.1-4643048328658944/windows-x64/Antigravity-x64.exe"
+}
